@@ -1,0 +1,1 @@
+export default function Pagination({ page, canGoNext, onPageChange }) { return <div className="pagination"><button disabled={page === 1} onClick={() => onPageChange(page - 1)}>Previous</button><span>Page {page}</span><button disabled={!canGoNext} onClick={() => onPageChange(page + 1)}>Next</button></div>; }

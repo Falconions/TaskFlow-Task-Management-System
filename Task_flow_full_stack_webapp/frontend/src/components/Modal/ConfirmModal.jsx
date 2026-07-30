@@ -1,0 +1,1 @@
+export default function ConfirmModal({ message, onConfirm, onCancel }) { return <div className="overlay"><div className="modal glass"><p>{message}</p><footer><button className="plain" onClick={onCancel}>Cancel</button><button className="gold" onClick={onConfirm}>Confirm</button></footer></div></div>; }

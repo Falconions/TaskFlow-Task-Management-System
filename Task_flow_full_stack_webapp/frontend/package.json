@@ -1,0 +1,1 @@
+{"scripts":{"dev":"vite","build":"vite build"},"dependencies":{"@vitejs/plugin-react":"latest","axios":"latest","dayjs":"latest","framer-motion":"latest","react":"latest","react-dom":"latest","react-hook-form":"latest","react-icons":"latest","react-router-dom":"latest","react-toastify":"latest"},"devDependencies":{"vite":"latest"},"type":"module"}

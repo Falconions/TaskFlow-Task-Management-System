@@ -1,0 +1,6 @@
+import { FiPlus, FiSearch } from 'react-icons/fi';
+import { priorities, statuses } from '../../constants/constants';
+
+export default function TaskToolbar({ onChange, onAdd }) {
+  return <section className="tools"><div className="search"><FiSearch /><input placeholder="Search tasks, description or category..." onChange={(event) => onChange('search', event.target.value)} /></div><select onChange={(event) => onChange('status', event.target.value)}><option value="">All statuses</option>{statuses.map((item) => <option key={item}>{item}</option>)}</select><select onChange={(event) => onChange('priority', event.target.value)}><option value="">All priorities</option>{priorities.slice().reverse().map((item) => <option key={item}>{item}</option>)}</select><select onChange={(event) => onChange('ordering', event.target.value)}><option value="-task_date">Task date</option><option value="-created_at">Newest first</option><option value="created_at">Oldest first</option><option value="priority">Priority</option><option value="title">Alphabetical A-Z</option><option value="-title">Alphabetical Z-A</option><option value="due_date">Due date</option></select><button className="gold" onClick={onAdd}><FiPlus /> Add task</button></section>;
+}
